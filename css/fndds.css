@@ -1,0 +1,35 @@
+.flipbook .layout{
+	font-family: "Stempel-Garamond-W01-Roman";
+}
+
+.flipbook .layout p{
+	
+	font-family: "Stempel-Garamond-W01-Roman";
+	margin: 15px 30px;
+	line-height: 22px;
+}
+.flipbook .layout.capital,
+.flipbook .layout .no-indent{
+	text-indent: 0;
+}
+
+.flipbook .layout p{
+	font-family: "Stempel-Garamond-W01-Roman";
+	margin: 30px 65px;
+	line-height: 22px;
+
+}
+
+.layout hr{
+	margin-top: 1.3rem;
+	margin-left:auto;
+	margin-right: auto;
+	width: 75%;
+}
+
+.flipbook .layout select{
+    font-family: "Stempel-Garamond-W01-Roman";
+    font-size: 1.2em;
+    margin: 10px 65px -25px 65px;  
+    padding: 5px;
+}
